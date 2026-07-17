@@ -18,22 +18,24 @@ Predict diseases from symptoms using an intelligent machine learning model with 
 ---
 
 ## 📸 Application Preview
+<img width="1447" height="697" alt="image" src="https://github.com/user-attachments/assets/8a431ded-445a-4b9a-95f3-c8023e636481" />
 
-> **Replace these with your screenshots before pushing to GitHub.**
 
 ### 🏠 Home Page
 
-<p align="center">
-<img src="screenshots/home.png" width="900">
-</p>
+
+<img width="1255" height="936" alt="image" src="https://github.com/user-attachments/assets/8c86ce1c-1c7a-429e-a305-cf1f71c2f001" />
+
 
 ---
 
-### 🤖 Prediction Result
+### 🤖 Prediction Results
 
-<p align="center">
-<img src="screenshots/result.png" width="900">
-</p>
+<img width="893" height="922" alt="image" src="https://github.com/user-attachments/assets/b1db1749-8feb-4ca2-9d23-7991e37e673a" />
+<img width="856" height="882" alt="image" src="https://github.com/user-attachments/assets/148abcf7-cb49-498e-b059-519c9369d173" />
+
+
+
 
 ---
 
@@ -126,83 +128,6 @@ Interactive Web Interface
 
 ---
 
-# 🚀 Getting Started
-
-## Clone Repository
-
-```bash
-git clone https://github.com/yourusername/Smart-Disease-Prediction.git
-
-cd Smart-Disease-Prediction
-```
-
----
-
-## Create Virtual Environment
-
-### Windows
-
-```bash
-python -m venv venv
-
-venv\Scripts\activate
-```
-
-### Linux / macOS
-
-```bash
-python3 -m venv venv
-
-source venv/bin/activate
-```
-
----
-
-## Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
----
-
-## Run Application
-
-```bash
-python app.py
-```
-
-Visit
-
-```
-http://127.0.0.1:5000
-```
-
----
-
-# 📁 Project Structure
-
-```
-Smart-Disease-Prediction/
-│
-├── static/
-│   ├── style.css
-│
-├── templates/
-│   └── index.html
-│
-├── model/
-│   ├── random_forest.pkl
-│   └── label_encoder.pkl
-│
-├── Training.csv
-├── app.py
-├── requirements.txt
-└── README.md
-```
-
----
-
 # 📈 Model Performance
 
 | Metric | Score |
@@ -235,7 +160,12 @@ Smart-Disease-Prediction/
 
 **Abhiram Reddy**
 
-AI & Data Science Student
+B.Tech – Artificial Intelligence & Data Science Student
+
+- GitHub: https://github.com/abhi021410-ship-it
+- LinkedIn: https://www.linkedin.com/in/abhiram-reddy-7470b6344/
+
+---
 
 Passionate about AI, Machine Learning, and Full Stack Development.
 
