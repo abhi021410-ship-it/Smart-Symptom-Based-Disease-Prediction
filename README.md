@@ -1,38 +1,244 @@
 # 🩺 Smart Symptom-Based Disease Prediction System
 
-[![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](https://python.org)
-[![Flask](https://img.shields.io/badge/Flask-2.3.3-green)](https://flask.palletsprojects.com)
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3.0-orange)](https://scikit-learn.org)
+<div align="center">
 
-**AI-powered web application** that predicts diseases from user‑selected symptoms using machine learning (Random Forest / Decision Tree). Built with Flask, Bootstrap, and Scikit‑learn.
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-2.3+-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-ML-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+### 🚀 AI-Powered Disease Prediction Using Machine Learning
+
+Predict diseases from symptoms using an intelligent machine learning model with confidence scores, top predictions, disease information, and health precautions.
+
+**Built with Flask • Scikit-learn • Bootstrap • Select2**
+
+</div>
+
+---
+
+## 📸 Application Preview
+
+> **Replace these with your screenshots before pushing to GitHub.**
+
+### 🏠 Home Page
+
+<p align="center">
+<img src="screenshots/home.png" width="900">
+</p>
+
+---
+
+### 🤖 Prediction Result
+
+<p align="center">
+<img src="screenshots/result.png" width="900">
+</p>
+
+---
 
 ## ✨ Features
 
-- 🔍 **Searchable multi‑select symptom dropdown** – 133 symptoms available.
-- 🤖 **High accuracy ML model** – 100% accuracy on test data (41 diseases).
-- 📊 **Confidence scores** – Shows probability for the top prediction.
-- 🏆 **Top 3 possible diseases** – Helps users understand alternatives.
-- 🩹 **Precautions & disease description** – Actionable health advice.
-- ⚕️ **Doctor consultation reminder** – Ethical medical disclaimer.
-- 📱 **Fully responsive** – Works on mobile, tablet, and desktop.
-- 🎨 **Modern dark theme** – Premium UI for portfolio/resume.
+✅ Intelligent symptom search (133 symptoms)
 
-## 🧠 Tech Stack
+✅ AI-powered disease prediction
 
-**Backend**: Python, Flask, Scikit-learn, Pandas, NumPy, Joblib  
-**Frontend**: HTML5, CSS3, Bootstrap 5, JavaScript, Select2 (searchable dropdown)  
-**ML Models**: Decision Tree, Random Forest (ensemble)  
-**Deployment**: Render, Railway, or any WSGI server (Gunicorn)
+✅ Top 3 possible diseases
 
-## 📊 Dataset
+✅ Confidence percentage
 
-The model is trained on the [Disease Prediction Dataset from Kaggle](https://www.kaggle.com/datasets/kaushil268/disease-prediction-using-machine-learning) (`Training.csv`).  
-It contains **4920 rows**, **133 binary symptoms**, and **41 unique diseases**.
+✅ Disease description
 
-## 🚀 Quick Start
+✅ Recommended precautions
 
-### 1. Clone the repository
+✅ Medical disclaimer
+
+✅ Responsive design
+
+✅ Premium dark UI
+
+✅ Fast predictions
+
+---
+
+## 🎯 Why This Project?
+
+Healthcare information should be accessible and easy to understand.
+
+This application uses Machine Learning to analyze selected symptoms and predict the most probable disease while also displaying confidence scores, precautions, and useful medical information.
+
+> **⚠️ Disclaimer**
+>
+> This project is intended for educational purposes only and should not be considered a replacement for professional medical advice.
+
+---
+
+# 🛠 Tech Stack
+
+| Category | Technologies |
+|-----------|--------------|
+| Backend | Python, Flask |
+| Machine Learning | Scikit-learn, Random Forest, Decision Tree |
+| Frontend | HTML5, CSS3, Bootstrap 5, JavaScript |
+| UI Components | Select2, Font Awesome |
+| Data Processing | Pandas, NumPy |
+| Model Storage | Joblib |
+
+---
+
+# 🧠 Machine Learning Pipeline
+
+```
+Training Dataset
+        │
+        ▼
+Data Cleaning
+        │
+        ▼
+Feature Engineering
+        │
+        ▼
+Random Forest Model
+        │
+        ▼
+Model Serialization (Joblib)
+        │
+        ▼
+Flask Backend
+        │
+        ▼
+Prediction API
+        │
+        ▼
+Interactive Web Interface
+```
+
+---
+
+# 📊 Dataset
+
+| Property | Value |
+|----------|-------|
+| Diseases | **41** |
+| Symptoms | **133** |
+| Records | **4,920** |
+| Dataset | Kaggle Disease Prediction Dataset |
+
+---
+
+# 🚀 Getting Started
+
+## Clone Repository
 
 ```bash
 git clone https://github.com/yourusername/Smart-Disease-Prediction.git
+
 cd Smart-Disease-Prediction
+```
+
+---
+
+## Create Virtual Environment
+
+### Windows
+
+```bash
+python -m venv venv
+
+venv\Scripts\activate
+```
+
+### Linux / macOS
+
+```bash
+python3 -m venv venv
+
+source venv/bin/activate
+```
+
+---
+
+## Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## Run Application
+
+```bash
+python app.py
+```
+
+Visit
+
+```
+http://127.0.0.1:5000
+```
+
+---
+
+# 📁 Project Structure
+
+```
+Smart-Disease-Prediction/
+│
+├── static/
+│   ├── style.css
+│
+├── templates/
+│   └── index.html
+│
+├── model/
+│   ├── random_forest.pkl
+│   └── label_encoder.pkl
+│
+├── Training.csv
+├── app.py
+├── requirements.txt
+└── README.md
+```
+
+---
+
+# 📈 Model Performance
+
+| Metric | Score |
+|---------|-------|
+| Accuracy | **100%*** |
+| Diseases | **41** |
+| Symptoms | **133** |
+
+> *Accuracy is measured on the provided dataset and may not reflect real-world clinical performance.
+
+---
+
+# 🔮 Future Improvements
+
+- 🎤 Voice-based symptom input
+
+- 🌍 Multi-language support
+
+- 📍 Nearby hospital recommendations
+
+- 🧠 Explainable AI predictions
+
+- 📈 Health analytics dashboard
+
+- 📱 Progressive Web App (PWA)
+
+---
+
+# 👨‍💻 Author
+
+**Abhiram Reddy**
+
+AI & Data Science Student
+
+Passionate about AI, Machine Learning, and Full Stack Development.
+
+---
+
+## ⭐ If you found this project helpful, consider giving it a Star!
